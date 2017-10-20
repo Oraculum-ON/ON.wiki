@@ -1,6 +1,6 @@
 ![Oraculum](https://github.com/Oraculum-ON/ON/blob/master/exemplo/public/img/oraculum.png?raw=true)
 
-**Oraculum-ON** é um Framework MVC PHP integrante do projeto **Oraculum Network**, criado em 2009 com foco em simplificar o desenvolvimento de aplicações diversas.
+**Oraculum::ON** é um Framework MVC PHP integrante do projeto **Oraculum Network**, criado em 2009 com foco em simplificar o desenvolvimento de aplicações diversas.
 
 # 1. Conhecendo o Oraculum
 
