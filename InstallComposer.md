@@ -5,6 +5,7 @@
 **2.** Crie um diretório para o seu projeto no _Document Root_ do seu **Apache** (/var/www/html, C:\wamp\www, etc)
 
 **3.** Abra o console no diretório criado e execute o seguinte comando:
+
 `composer require oraculum-on/on`
 
 **4.** Copie ou mova a pasta **/vendor/oraculum-on/on/exemplo** para **/exemplo**
