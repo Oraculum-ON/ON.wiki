@@ -6,31 +6,31 @@
 
 ## Qual o significado de Oraculum? Não seria uma cópia de um nome de outra empresa só alterado um pouco?
 
-*R.:* Oraculum significa Oráculo em Latim, em nenhum momento houve a intenção de se basear em nome já existente e registrado. Desde antes de surgir a idéia do nome Oraculum, optou-se por dar um nome em Latim para o Framework, pois é uma língua que deu origem a vários idiomas e que merece o seu respeito. Somente a título de curiosidade, além de Oraculum Framework, houveram outras idéias.
+**R.:** Oraculum significa Oráculo em Latim, em nenhum momento houve a intenção de se basear em nome já existente e registrado. Desde antes de surgir a idéia do nome Oraculum, optou-se por dar um nome em Latim para o Framework, pois é uma língua que deu origem a vários idiomas e que merece o seu respeito. Somente a título de curiosidade, além de Oraculum Framework, houveram outras idéias.
 
 ## Como posso utilizar o Oraculum Framework, sem ter a certeza de por quanto tempo o projeto evoluirá?
 
-*R.:* Esta pergunta é uma das mais importantes, muitos levam isso em conta ao adotar um Framework. A resposta para ela é bem simples no caso do Oraculum: Enquanto tiverem pessoas utilizando, deverá haver uma comunidade de usuários, e como em um Framework o usuário final é um programador, suas necessidades podem ser levadas a essas comunidades que por si só podem fazer o projeto evoluir, e muito. Esse é um dos focos do Oraculum Framework, dar a liberdade e incentivar a sua comunidade para que façam com que a força do PHP seja mostrada. Ah, e o projeto surgiu lá em 2009 :)
+**R.:** Esta pergunta é uma das mais importantes, muitos levam isso em conta ao adotar um Framework. A resposta para ela é bem simples no caso do Oraculum: Enquanto tiverem pessoas utilizando, deverá haver uma comunidade de usuários, e como em um Framework o usuário final é um programador, suas necessidades podem ser levadas a essas comunidades que por si só podem fazer o projeto evoluir, e muito. Esse é um dos focos do Oraculum Framework, dar a liberdade e incentivar a sua comunidade para que façam com que a força do PHP seja mostrada. Ah, e o projeto surgiu lá em 2009 :)
 
 ## Existe ferramentas de templates HTML que são bem conhecidas? Por que não são utilizadas no Framework?
 
-*R.:* Porque um dos focos do Oraculum Framework é a simplicidade. HTML é um padrão universal adotado na internet, e quem sabe trabalhar com uma ferramenta de templates HTML sabe trabalhar com HTML, já o contrário não é verdadeiro. Por esse fato, no Oraculum Framework, foi optado por manter o HTML como base para a camada de visualização, no lugar de uma ferramenta de templates. Porém, no futuro algumas coisas podem ser automatizadas na geração do HTML para atender a necessidade que alguns usuários eventualmente terão.
+**R.:** Porque um dos focos do Oraculum Framework é a simplicidade. HTML é um padrão universal adotado na internet, e quem sabe trabalhar com uma ferramenta de templates HTML sabe trabalhar com HTML, já o contrário não é verdadeiro. Por esse fato, no Oraculum Framework, foi optado por manter o HTML como base para a camada de visualização, no lugar de uma ferramenta de templates. Porém, no futuro algumas coisas podem ser automatizadas na geração do HTML para atender a necessidade que alguns usuários eventualmente terão.
 
 ## O que significa estes símbolos cheios de traços na logo do Oraculum Framework?
 
-*R.:* Este é um símbolo do I Ching, um dos mais antigos e seguidos oráculos asiáticos, a forma mais simples de você entender o que significa estes símbolos, é você buscar o conhecimento para compreender um pouco do todo que se esconde por trás dos conceitos de uma das várias filosofias que existem no universo.
+**R.:** Este é um símbolo do I Ching, um dos mais antigos e seguidos oráculos asiáticos, a forma mais simples de você entender o que significa estes símbolos, é você buscar o conhecimento para compreender um pouco do todo que se esconde por trás dos conceitos de uma das várias filosofias que existem no universo.
 
 ## Por que eu devo utilizar um Framework?
 
-*R.:* Porque utilizar um Framework é algo complicado, mas que se você souber utilizar, essa complicação pode se transformar em um descomplicador de problemas no futuro. Utilizando um Framework você adota uma nova visão na hora de desenvolver, é como se ao invés de você ficar falando para alguém montar algo, você mesmo fosse pegando as peças e montando o seu quebra-cabeças.
+**R.:** Porque utilizar um Framework é algo complicado, mas que se você souber utilizar, essa complicação pode se transformar em um descomplicador de problemas no futuro. Utilizando um Framework você adota uma nova visão na hora de desenvolver, é como se ao invés de você ficar falando para alguém montar algo, você mesmo fosse pegando as peças e montando o seu quebra-cabeças.
 
 ## Por que devo utilizar o Oraculum?
 
-*R.:* Uma das respostas que melhor responderia esta pergunta seria: Porque o Oraculum não é apenas mais uma pilha de classes e funções. O Oraculum se trata de uma nova filosofia, um novo paradigma de desenvolvimento. Desde a escolha do nome, da logo, do funcionamento; foi optado por dar um significado maior à sua existência. Desta forma, quem optar por utilizá-lo, estará utilizando uma ferramenta com utilidades e significados. Se o desenvolvedor der valor a tudo o que dispõe, não haverá limites para o que a sua imaginação exigir que seja desenvolvido.
+**R.:** Uma das respostas que melhor responderia esta pergunta seria: Porque o Oraculum não é apenas mais uma pilha de classes e funções. O Oraculum se trata de uma nova filosofia, um novo paradigma de desenvolvimento. Desde a escolha do nome, da logo, do funcionamento; foi optado por dar um significado maior à sua existência. Desta forma, quem optar por utilizá-lo, estará utilizando uma ferramenta com utilidades e significados. Se o desenvolvedor der valor a tudo o que dispõe, não haverá limites para o que a sua imaginação exigir que seja desenvolvido.
 
 ## Tá, mas e o que o Oraculum tem que é melhor que os outros?
 
-*R.:* Muita coisa, ou pouca coisa. O que é melhor pra um pode não ser melhor para outro. Mas, um dos diferenciais do Oraculum, é que há uma preocupação em procurar o que é melhor para a maioria. Atualmente o que mais foi identificado que seria importante melhorar em comparação a outros Frameworks está listado abaixo:
+**R.:** Muita coisa, ou pouca coisa. O que é melhor pra um pode não ser melhor para outro. Mas, um dos diferenciais do Oraculum, é que há uma preocupação em procurar o que é melhor para a maioria. Atualmente o que mais foi identificado que seria importante melhorar em comparação a outros Frameworks está listado abaixo:
 
 * Documentação
 * Segurança
