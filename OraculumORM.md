@@ -1,0 +1,43 @@
+# Conhecendo o ORM do Oraculum
+
+**[Active Record](http://en.wikipedia.org/wiki/Active_record_pattern)** é um padrão de desenvolvimento que realiza o gerenciamento de registros de entidades de bancos de dados através de objetos. Veja o exemplo abaixo...
+
+```php
+<?php
+    /* Carrega a configuração do banco
+       A classe procura por um arquivo mysql.php dentro da pasta models semelhante a este arquivo
+        A partir de então, LoadModelClass já mapeia a entidade/tabela e cria o
+        objeto relacionado com todos os atributos */
+    $db=new Models('mysql');
+
+    // Mapeia a tabela/entidade noticias do banco
+    $db->loadDynamicModelClass('noticias');
+
+    // Cadastro
+    $noticia=new ON\Noticias();
+    $noticia->titulo='teste';
+    $noticia->texto='texto da noticia';
+    $noticia->save();
+
+    // Busca todas
+    $noticias=new ON\Noticias();
+    $noticias=$noticias->getAll();
+    foreach($noticias as $noticia):
+        echo $noticia->titulo.'<br />'; // Exibindo o título
+    endforeach;
+
+    // Busca mais de uma com algum filtro
+    $noticias=new ON\Noticias();
+    $noticias=$noticias->getAllByPublicada(true);
+    foreach ($noticias as $noticia):
+        echo $noticia->titulo.'<br />'; // Exibindo o título
+    endforeach;
+
+    // Busca uma apenas
+    $noticias=new Noticias();
+    $noticia=$noticias->getByCodigo(1); // Poderia ser getByTitulo ou outro campo
+    echo $noticia->titulo; // Exibindo o título
+    
+    // Removendo
+    $noticia->delete();'); 
+```
