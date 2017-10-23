@@ -39,5 +39,5 @@
     echo $noticia->titulo; // Exibindo o título
     
     // Removendo
-    $noticia->delete();'); 
+    $noticia->delete();
 ```
