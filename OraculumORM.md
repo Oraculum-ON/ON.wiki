@@ -4,6 +4,8 @@
 
 ```php
 <?php
+    use ON\Models;
+
     /* Carrega a configuração do banco.
        A classe procura por um arquivo mysql.php dentro da pasta models semelhante a este arquivo.
        A partir de então, LoadModelClass já mapeia a entidade/tabela e cria o
@@ -34,7 +36,7 @@
     endforeach;
 
     // Busca uma apenas
-    $noticias=new Noticias();
+    $noticias=new ON\Noticias();
     $noticia=$noticias->getByCodigo(1); // Poderia ser getByTitulo ou outro campo
     echo $noticia->titulo; // Exibindo o título
     
