@@ -4,10 +4,10 @@
 
 ```php
 <?php
-    /* Carrega a configuração do banco
-       A classe procura por um arquivo mysql.php dentro da pasta models semelhante a este arquivo
-        A partir de então, LoadModelClass já mapeia a entidade/tabela e cria o
-        objeto relacionado com todos os atributos */
+    /* Carrega a configuração do banco.
+       A classe procura por um arquivo mysql.php dentro da pasta models semelhante a este arquivo.
+       A partir de então, LoadModelClass já mapeia a entidade/tabela e cria o
+       objeto relacionado com todos os atributos */
     $db=new Models('mysql');
 
     // Mapeia a tabela/entidade noticias do banco
