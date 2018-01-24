@@ -7,11 +7,9 @@ Crie um arquivo no diretório de controladores (como padrão está localizada em
     use ON\App;  
     class HelloWorldController{  
         public function __construct() {  
-            App::loadView()  
-                ->addTemplate('geral') 
-                ->loadPage('helloworld'); 
-            } 
-        }
+            App::loadView('helloworld', 'geral');
+        } 
+    }
 ```
 
 
@@ -22,12 +20,10 @@ se desejar pode incluir apenas
 ```php
 <?php 
     use ON\App; 
-    App::loadView() 
-        ->addTemplate('geral') 
-        ->loadPage('helloworld');
+    App::loadView('helloworld', 'geral');
 ```
 
-A função **loadPage** carrega a _view_ com o nome **helloworld**, logo, você deve criar um arquivo **helloworld.php** na pasta das _views_ (como padrão está localizada em **views/pages** mas o caminho também pode ser alterado)
+A função **loadView** carrega a _view_ com o nome **helloworld**, utilizando o template geral (views/templates/geral.xml), logo, você deve criar um arquivo **helloworld.php** na pasta das _views_ (como padrão está localizada em **views/pages** mas o caminho também pode ser alterado)
 
 Inclua neste arquivo o que quiser...
 
