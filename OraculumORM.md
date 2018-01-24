@@ -8,35 +8,35 @@
 
     /* Carrega a configuração do banco.
        A classe procura por um arquivo mysql.php dentro da pasta models semelhante a este arquivo.
-       A partir de então, LoadModelClass já mapeia a entidade/tabela e cria o
+       A partir de então, loadTable mapeia a entidade/tabela e cria o
        objeto relacionado com todos os atributos */
     $db=new Models('mysql');
 
     // Mapeia a tabela/entidade noticias do banco
-    $db->loadDynamicModelClass('noticias');
+    $db->loadTable('noticias');
 
     // Cadastro
-    $noticia=new ON\Noticias();
+    $noticia=new ON\Tables\Noticias();
     $noticia->titulo='teste';
     $noticia->texto='texto da noticia';
     $noticia->save();
 
     // Busca todas
-    $noticias=new ON\Noticias();
+    $noticias=new ON\Tables\Noticias();
     $noticias=$noticias->getAll();
     foreach($noticias as $noticia):
         echo $noticia->titulo.'<br />'; // Exibindo o título
     endforeach;
 
     // Busca mais de uma com algum filtro
-    $noticias=new ON\Noticias();
+    $noticias=new ON\Tables\Noticias();
     $noticias=$noticias->getAllByPublicada(true);
     foreach ($noticias as $noticia):
         echo $noticia->titulo.'<br />'; // Exibindo o título
     endforeach;
 
     // Busca uma apenas
-    $noticias=new ON\Noticias();
+    $noticias=new ON\Tables\Noticias();
     $noticia=$noticias->getByCodigo(1); // Poderia ser getByTitulo ou outro campo
     echo $noticia->titulo; // Exibindo o título
     
