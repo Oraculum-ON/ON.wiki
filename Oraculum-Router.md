@@ -21,7 +21,7 @@ O Router do Oraculum adiciona algumas opções adicionais para trabalhar com par
 
   $router->get('filtro/$filtro', function($tipo, $filtro){
     // rotina de filtragem
-    // solicitando http://localhost/noticias/esporte/futebol:
+    // solicitando http://localhost/noticias/esporte/filtro/futebol:
     //   $tipo = 'esporte';
     //   $filtro = 'futebol';
   });
