@@ -6,7 +6,7 @@
 
 **3.** Abra o console no diretório criado e execute o seguinte comando:
 
-`composer require oraculum-on/on`
+`composer require oraculum-on/on:dev-master`
 
 **4.** Copie ou mova a pasta **/vendor/oraculum-on/on/exemplo** para **/exemplo**
 
