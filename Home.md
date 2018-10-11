@@ -11,6 +11,7 @@
 
 # 2. Explorando as Funcionalidades
 
+* [[Utilizando o Router do Oraculum|Oraculum-Router]]
 * [[Conhecendo o ORM do Oraculum|OraculumORM]]
 * [[Utilizando o gerador de códigos (Scaffolding)|GeradorDeCodigoOraculum]]
 * [[Plugins disponíveis|plugins]]
