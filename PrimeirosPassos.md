@@ -4,7 +4,7 @@ Crie um arquivo no diretório de controladores (como padrão está localizada em
 
 ```php
 <?php  
-    use ON\App;  
+    use Oraculum\App;  
     class HelloWorldController{  
         public function __construct() {  
             App::loadView('helloworld', 'geral');
@@ -19,7 +19,7 @@ se desejar pode incluir apenas
 
 ```php
 <?php 
-    use ON\App; 
+    use Oraculum\App; 
     App::loadView('helloworld', 'geral');
 ```
 
